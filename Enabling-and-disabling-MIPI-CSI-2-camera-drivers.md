@@ -30,6 +30,6 @@ To disable the Omnivision driver module permanently, go to /etc/modprobe.d/black
 and append a line with the driver module you want to disable: 
 
 ```shell
-#  Go to the end of the .conf file and append a line with the driver module you want to disable
+#  Go to the end of the .conf file. Append a line with the driver module you want to disable
 blacklist ov5642_camera
 ```
